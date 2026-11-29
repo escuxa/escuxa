@@ -1,29 +1,19 @@
-<h2 align="left">Hola 👋! Me llamo César, soy un estudiante en el ITT cursando la carrera de Sistemas Computacionales</h2>
+# 💫 About Me:
+### 👋 About Me<br><br>Hi, I'm **César Lepe** — a Computer Systems Engineering student at **Instituto Tecnológico de Tijuana (ITT)** and a Junior Researcher at **TreeLab** (Graduate Program in Engineering Sciences).<br><br>My work sits at the intersection of **Evolutionary Computing**, **High-Performance Computing**, and **Machine Learning**:<br><br>
+- 🧬 **Research:** Developing GPU-accelerated **Geometric Semantic Genetic Programming (GSGP-CUDA)** algorithms for binary and multilabel classification, with research presented at *NEO 2025*.<br>
+- ⚡ **Core Stack:** `C++` · `CUDA` · `Python` · `PyTorch` · `SQL` · `Docker` · `Linux`<br>
+- 🛠️ **Building:**
+  - **Signalia:** Mexican Sign Language (LSM) recognition & translation using **Sign Language Transformers (CVPR'20)**.
+  - **Local-First AI & RAG:** Knowledge management tools powered by `FastAPI`, `ChromaDB`, and `Ollama`.
+  - **Software Systems:** Full-stack web applications and custom cross-platform desktop/POS software.
+- 💻 **Systems:** Linux enthusiast (Ubuntu & custom Linux From Scratch builds) focused on low-level optimization, parallel computing, and clean architecture.
 
-###
 
-<img align="right" height="150" src="https://media2.giphy.com/media/v1.Y2lkPTc5MGI3NjExMjZ2MnlzczVubmNrdTBuMGhvYTU0dWh6ZjRubjR5aWNiaWxramowMSZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9Zw/QtZSl6mcqfmvCBI2cb/giphy.gif"  />
+# 💻 Tech Stack:
+![C++](https://img.shields.io/badge/c++-%2300599C.svg?style=for-the-badge&logo=c%2B%2B&logoColor=white) ![C](https://img.shields.io/badge/c-%2300599C.svg?style=for-the-badge&logo=c&logoColor=white) ![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54) ![nVIDIA](https://img.shields.io/badge/cuda-000000.svg?style=for-the-badge&logo=nVIDIA&logoColor=green)
 
-###
 
-<img align="left" height="150" src="https://media2.giphy.com/media/v1.Y2lkPTc5MGI3NjExNHQ1Ym14djR5cnd5cjR1NzRscjQ2end5YmZhcGY3YnY4OHBxaG9nOSZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9Zw/tcs5XheCK0bKga2o9F/giphy.gif"  />
+---
+[![](https://komarev.com/ghpvc/?username=CesarLepeITT&icon=0)](https://visitcount.itsvg.in)
 
-###
-
-<div align="center">
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg" height="30" alt="python logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/csharp/csharp-original.svg" height="30" alt="csharp logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/c/c-original.svg" height="30" alt="c logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/cplusplus/cplusplus-original.svg" height="30" alt="cplusplus logo"  />
-</div>
-
-###
-
-<div align="center">
-  <img src="https://visitor-badge.laobi.icu/badge?page_id=CesarLepeITT.CesarLepeITT&"  />
-</div>
-
-###
+<!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
